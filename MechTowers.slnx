@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Solution>
+	<Configurations>
+		<BuildType Name="1.7_DEBUG" />
+		<BuildType Name="1.7" />
+		<BuildType Name="1.4_DEBUG" />
+		<BuildType Name="1.4" />
+		<BuildType Name="1.5_DEBUG" />
+		<BuildType Name="1.5" />
+		<BuildType Name="1.6_DEBUG" />
+		<BuildType Name="1.6" />
+	</Configurations>
+	<Folder Name="/Solution Elements/">
+		<File Path=".config/dotnet-tools.json" />
+		<File Path=".editorconfig" />
+		<File Path=".filenesting.json" />
+		<File Path=".github/workflows/build.yml" />
+		<File Path=".gitignore" />
+		<File Path="global.json" />
+		<File Path="README.md" />
+		<File Path="versions.json" />
+	</Folder>
+	<Project Path="src/MechTowers.csproj" />
+</Solution>

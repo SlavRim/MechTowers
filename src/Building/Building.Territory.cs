@@ -1,4 +1,6 @@
-﻿namespace MechTowers;
+﻿using RimTerritory;
+
+namespace MechTowers;
 
 partial class Building
 {

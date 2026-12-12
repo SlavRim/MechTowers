@@ -33,7 +33,7 @@
 				<maxAssignedPawnsCount>1</maxAssignedPawnsCount>
 			</li>
 		</comps>
-		<fillPercent>0.9</fillPercent>
+		<fillPercent>1</fillPercent>
 	</MechTowers.BuildingDef>
 
 	<MechTowers.BuildingDef ParentName="MechTowers_BuildingBase">
@@ -152,8 +152,6 @@
 		<description>This small signal beacon can direct signals that are capable of overclocking the mechanoids processing units, granting a direct bonus to movement and manipulation.\nThe tradeoff being that the beacon is very limited by it's wavelength variety. It is limited to directing a maximum of 2 mechanoids simultaneously, and the radio waves can only reach a very short range.</description>
 
 		<size>(1,1)</size>
-
-		<fillPercent>0.4</fillPercent>
 
 		<graphicData>
 			<texPath>Things/Building/MechanoidOverdriveBeacon</texPath>

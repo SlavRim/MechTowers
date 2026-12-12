@@ -26,21 +26,21 @@ public static partial class Building_Extensions
     /// Gets cache of buildings bound to the <paramref name="pawn"/>.
     /// </summary>
     /// <param name="pawn"></param>
-    public static List<Building> GetBoundBuildings(this Pawn pawn)
+    public static PawnBuildingsCache GetBoundBuildings(this Pawn pawn)
     {
-        if (pawn is not { MapHeld: not null }) return new();
+        if (pawn is not { MapHeld: not null }) return new(pawn);
 
         bool BoundPredicate(Building building) => 
             building.Owner == pawn;
 
-        if (!PawnBuildingsCache.Global.TryGetValue(pawn, out var cache))
+        if (!PawnBuildingsCache.TryGet(pawn, out var cache))
         {
             var buildings = pawn.MapHeld.GetBuildingsByPredicate(BoundPredicate);
             cache = new(pawn, buildings);
         }
-        cache.RemoveAll(x => !BoundPredicate(x));
+        cache!.RemoveAll(x => !BoundPredicate(x));
 
-        return (PawnBuildingsCache.Global[pawn] = cache);
+        return PawnBuildingsCache.GetOrAdd(pawn, cache!);
     }
     public static IEnumerable<Building> GetBoundBuildings(this Pawn pawn, Predicate<Building> predicate) =>
         pawn.GetBoundBuildings()
