@@ -41,9 +41,14 @@ public static partial class Extensions
     public static bool IsMechanitor(this Pawn pawn) => IsMechanitor(pawn, out _);
     public static bool IsPlayerFaction(this Thing thing) => thing?.Faction?.IsPlayer ?? false;
 
-    public static IEnumerable<Pawn> GetSelectedDraftedMechs(Pawn mechanitor) => 
-        Find.Selector.SelectedPawns
-        .Where(x => 
+    public static IEnumerable<Pawn> GetSelectedDraftedMechs(Pawn mechanitor) =>
+        // Do not use Selector.SelectedPawns here: it clears and repopulates a shared static list on every
+        // access, which invalidates enumerators over that list. This method is called from CanCommandTo,
+        // which runs while the game is already enumerating the selected pawns (multi-select float menu),
+        // causing "Collection was modified; enumeration operation may not execute".
+        Find.Selector.SelectedObjectsListForReading
+        .OfType<Pawn>()
+        .Where(x =>
             x.GetOverseer() == mechanitor &&
             x.Drafted
         );
