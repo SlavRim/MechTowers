@@ -26,7 +26,8 @@ partial class Territory
                 ClearCells();
             }
         }
-        IntVec2 size;
+
+        private readonly IntVec2 size;
         /// <summary>
         /// The size of center. Rotated with the owner, since a rotated owner occupies a rotated area.
         /// </summary>
@@ -45,7 +46,7 @@ partial class Territory
             var cells = new HashSet<IntVec3>();
             foreach (var center in Centers())
             {
-                cells.UnionWith(GenRadial.RadialCellsAround(center, Radius, false));
+                cells.UnionWith(GenRadial.RadialCellsAround(center, Radius, true));
             }
             return cells;
         }
