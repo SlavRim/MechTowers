@@ -13,14 +13,22 @@ public static partial class Patches
         __result += bandwidth;
     }
 
-    [HarmonyPatch(typeof(Pawn_MechanitorTracker), nameof(CanCommandTo)), HarmonyPostfix]
-    public static void CanCommandTo(Pawn_MechanitorTracker __instance, ref bool __result, LocalTargetInfo target)
+    // Patch the mech-aware range check rather than Pawn_MechanitorTracker.CanCommandTo, which does not know
+    // which mech is being ordered. The game evaluates this check repeatedly (float menus, multi-pawn goto
+    // destination search), so MechOrder only posts its messages on an actual player click.
+    [HarmonyPatch(typeof(MechanitorUtility), nameof(InMechanitorCommandRange)), HarmonyPostfix]
+    public static void InMechanitorCommandRange(Pawn mech, LocalTargetInfo target, ref bool __result)
     {
-        var pawn = __instance.Pawn;
-        var mechs = GetSelectedDraftedMechs(pawn).ToList();
+        if (__result) return;
+        if (mech?.GetOverseer() is not { } overseer || mech.MapHeld != overseer.MapHeld) return;
+
+        // Resolve the order for the whole selected group the mech belongs to (link limits apply to the group).
+        var mechs = GetSelectedDraftedMechs(overseer).ToList();
+        if (!mechs.Contains(mech))
+            mechs = new() { mech };
+
         MechOrder order = new(mechs, target);
-        if (!__result) 
-            __result = order.AllowedFor(pawn).Handle();
+        __result = order.AllowedFor(overseer).Handle();
     }
 
     [HarmonyPatch(typeof(Pawn_MechanitorTracker), nameof(DrawCommandRadius)), HarmonyPrefix]
