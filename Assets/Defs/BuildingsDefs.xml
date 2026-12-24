@@ -19,6 +19,9 @@
 		</building>
 		<designationCategory>Biotech</designationCategory>
 
+		<placeWorkers>
+			<li>MechTowers.PlaceWorker_TerritoryPreview</li>
+		</placeWorkers>
 		<castEdgeShadows>false</castEdgeShadows>
 		<rotatable>false</rotatable>
 

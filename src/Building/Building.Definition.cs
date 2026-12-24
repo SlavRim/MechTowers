@@ -2,10 +2,6 @@
 
 public class BuildingDef : ThingDef
 {
-    public BuildingDef()
-    {
-    }
-
     public float GetStat(StatDef stat) => this.GetStatValueAbstract(stat);
 
     public virtual float Radius => GetStat(Defs.MechBuilding_Radius);

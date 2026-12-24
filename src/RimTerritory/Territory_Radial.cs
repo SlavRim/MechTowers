@@ -14,14 +14,13 @@ partial class Territory
             this.size = size;
         }
 
-        private float radius;
         public virtual float Radius
         {
-            get => radius;
+            get;
             set
             {
-                if (radius == value) return;
-                radius = value;
+                if (Math.Abs(field - value) < 0.001f) return;
+                field = value;
                 // Cached cells depend on the radius.
                 ClearCells();
             }
@@ -36,20 +35,12 @@ partial class Territory
             get
             {
                 if (Owner is null) return size;
-                var occupied = GenAdj.OccupiedRect(Owner);
+                var occupied = Owner.OccupiedRect();
                 return new IntVec2(occupied.Width, occupied.Height);
             }
         }
 
-        protected override IEnumerable<IntVec3> GetCells()
-        {
-            var cells = new HashSet<IntVec3>();
-            foreach (var center in Centers())
-            {
-                cells.UnionWith(GenRadial.RadialCellsAround(center, Radius, true));
-            }
-            return cells;
-        }
+        protected override IEnumerable<IntVec3> GetCells() => Centers().GetRadialCells(Radius);
 
         /// <summary>
         /// Cells occupied by the center of this territory.
@@ -57,6 +48,6 @@ partial class Territory
         protected virtual IEnumerable<IntVec3> Centers() =>
             Owner is null
             ? new CellRect(Position.x, Position.z, Size.x, Size.z).Cells
-            : GenAdj.OccupiedRect(Owner).Cells;
+            : Owner.OccupiedRect().Cells;
     }
 }
