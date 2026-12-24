@@ -1,0 +1,11 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+	<MechBuilding_Radius.label>신호 반경</MechBuilding_Radius.label>
+	<MechBuilding_Radius.description>이 장치가 메카노이드에게 명령을 전달할 수 있는 최대 거리입니다.</MechBuilding_Radius.description>
+
+	<MechBuilding_MaxLinks.label>최대 연결 메카노이드 수</MechBuilding_MaxLinks.label>
+	<MechBuilding_MaxLinks.description>이 장치로부터 명령을 받을 수 있는 메카노이드의 최대 수입니다.</MechBuilding_MaxLinks.description>
+
+	<MechBuilding_Bandwidth.label>대역폭 증가</MechBuilding_Bandwidth.label>
+	<MechBuilding_Bandwidth.description>이 장치가 연결된 메카니터에게 제공하는 대역폭입니다.</MechBuilding_Bandwidth.description>
+</LanguageData>

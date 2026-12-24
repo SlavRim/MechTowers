@@ -1,0 +1,14 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+	<MechControlBeacon.label>Baliza de control mecanoide</MechControlBeacon.label>
+	<MechControlBeacon.description>Una pequeña baliza de radio capaz de replicar una longitud de onda más corta de la señal del mecaenlace del mecanitor vinculado.\n\nEsta baliza puede enlazarse con hasta 3 mecanoides.\n\nPor su pequeño tamaño y su sencillez, sus ondas de radio están limitadas a un área reducida.</MechControlBeacon.description>
+
+	<MechControlTower.label>Torre de control mecanoide</MechControlTower.label>
+	<MechControlTower.description>Una torre de radio capaz de una mayor variedad de longitudes de onda, similar a la señal del mecaenlace del mecanitor vinculado.\n\nEsta torre puede enviar órdenes a hasta 7 mecanoides, y sus ondas de radio llegan casi un 50 % más lejos que las de la baliza de control mecanoide.</MechControlTower.description>
+
+	<BandwidthControlTower.label>Torre de control de ancho de banda</BandwidthControlTower.label>
+	<BandwidthControlTower.description>Esta torre de control es capaz de dirigir señales de órdenes a un número ilimitado de mecanoides.\nTambién contiene un extensor de ancho de banda, que otorga 5 de ancho de banda al mecanitor vinculado.\nDebido a la carga de las señales de los mecanoides, consume una gran cantidad de energía.</BandwidthControlTower.description>
+
+	<MechOverdriveBeacon.label>Baliza de sobrecarga mecanoide</MechOverdriveBeacon.label>
+	<MechOverdriveBeacon.description>Esta pequeña baliza de señal puede dirigir señales capaces de overclockear las unidades de procesamiento de los mecanoides, otorgando una bonificación directa al movimiento y la manipulación.\nA cambio, la baliza está muy limitada en variedad de longitudes de onda: solo puede dirigir a un máximo de 2 mecanoides a la vez, y sus ondas de radio solo alcanzan un rango muy corto.</MechOverdriveBeacon.description>
+</LanguageData>

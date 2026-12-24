@@ -13,7 +13,44 @@
 		<li>1.6</li>
 		<li>1.7</li>
 	</supportedVersions>
-	<description>Build Mechanitor Towers that can replicate the order signals to mechs.</description>
+	<description><![CDATA[<b>Build Mechanitor Towers that can replicate the order signals to mechs.</b>
+
+————————————————
+
+• <i>Are you tired of having to stand near your battle mechanoids?</i>
+• <i>Does moving from your bed in the middle of the night just to tell some mechs where to go bother you?</i>
+
+       <i>Worry no longer! <b>'More Mechanitor Towers'</b> is designed just for you, lazy mechanitors!</i>
+
+————————————————
+
+This mod adds multiple new buildings to help you with managing and enhancing your mechanoids, and to extend the range of control your mechanitors can have; while still balancing the strength of this mechanic in a new and interesting way. While the towers do increase the range of command your mechanitor may have, each tower can only command a set number of mechanoids within it's range.
+
+————————————————
+
+<b>Compatibility</b>:
+<i>Not found any issues.</i>
+
+<b>Dependencies</b>:
+<i>Biotech DLC, Harmony, RimTerritory.</i>
+
+————————————————
+
+Source code (https://github.com/SlavRim/MechTowers) of this mod.
+
+<b>Check our disscusions, we are seeking for help with translations for this mod.</b>
+
+Credits & Support links:
+Sl4vP0weR (https://steamcommunity.com/id/42N3/) - code
+
+Sir Van (https://steamcommunity.com/id/UnVan) - art
+
+Aero Blue (https://steamcommunity.com/id/aerooblue/) - idea & management
+Support (https://ko-fi.com/aeroblue)
+
+————————————————
+
+Contact Aero Blue if you have ideas for future updates.]]></description>
 	<modDependencies>
 		<li>
 			<packageId>brrainz.harmony</packageId>

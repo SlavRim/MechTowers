@@ -1,0 +1,5 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+	<UnableOrderTo>无法向机械体下达命令!</UnableOrderTo>
+	<MayExceedLimit>机械体数量可能会超出上限。</MayExceedLimit>
+</LanguageData>

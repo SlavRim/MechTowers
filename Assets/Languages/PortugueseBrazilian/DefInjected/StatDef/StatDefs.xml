@@ -1,0 +1,11 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+	<MechBuilding_Radius.label>raio do sinal</MechBuilding_Radius.label>
+	<MechBuilding_Radius.description>A distância máxima em que este dispositivo pode transmitir ordens aos mecanoides.</MechBuilding_Radius.description>
+
+	<MechBuilding_MaxLinks.label>máximo de mecanoides vinculados</MechBuilding_MaxLinks.label>
+	<MechBuilding_MaxLinks.description>O limite de mecanoides que podem receber ordens deste dispositivo.</MechBuilding_MaxLinks.description>
+
+	<MechBuilding_Bandwidth.label>ganho de largura de banda</MechBuilding_Bandwidth.label>
+	<MechBuilding_Bandwidth.description>A quantidade de largura de banda que este dispositivo concede ao mecanitor vinculado.</MechBuilding_Bandwidth.description>
+</LanguageData>

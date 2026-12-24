@@ -1,0 +1,11 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+	<MechBuilding_Radius.label>信号半径</MechBuilding_Radius.label>
+	<MechBuilding_Radius.description>该设备能够向机械体传达命令的最大距离。</MechBuilding_Radius.description>
+
+	<MechBuilding_MaxLinks.label>最大连接机械体数</MechBuilding_MaxLinks.label>
+	<MechBuilding_MaxLinks.description>可以接收该设备命令的机械体数量上限。</MechBuilding_MaxLinks.description>
+
+	<MechBuilding_Bandwidth.label>带宽增益</MechBuilding_Bandwidth.label>
+	<MechBuilding_Bandwidth.description>该设备为绑定的机械师提供的带宽。</MechBuilding_Bandwidth.description>
+</LanguageData>

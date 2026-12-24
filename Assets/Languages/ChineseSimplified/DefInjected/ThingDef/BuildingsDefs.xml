@@ -1,0 +1,14 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+	<MechControlBeacon.label>机械体控制信标</MechControlBeacon.label>
+	<MechControlBeacon.description>一个小型无线电信标,能够复制所连接机械师的机械链接信号中较短的波长。\n\n该信标最多可连接 3 个机械体。\n\n由于体积小且构造简单,其无线电波仅限于较小的范围。</MechControlBeacon.description>
+
+	<MechControlTower.label>机械体控制塔</MechControlTower.label>
+	<MechControlTower.description>一座无线电塔,能够使用更丰富的波长,类似于所连接机械师的机械链接信号。\n\n该塔最多可向 7 个机械体发送命令,其无线电波的覆盖范围比机械体控制信标远将近 50%。</MechControlTower.description>
+
+	<BandwidthControlTower.label>带宽控制塔</BandwidthControlTower.label>
+	<BandwidthControlTower.description>这座控制塔能够向数量不限的机械体传送命令信号。\n它还包含一个带宽扩展器,为所连接的机械师提供 5 点带宽。\n由于要承受机械体信号的负荷,它会消耗大量电力。</BandwidthControlTower.description>
+
+	<MechOverdriveBeacon.label>机械体超频信标</MechOverdriveBeacon.label>
+	<MechOverdriveBeacon.description>这个小型信号信标能够发出为机械体处理单元超频的信号,直接提升移动和操作能力。\n代价是该信标的波长种类非常有限:同一时间最多只能引导 2 个机械体,其无线电波的范围也非常短。</MechOverdriveBeacon.description>
+</LanguageData>

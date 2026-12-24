@@ -1,0 +1,14 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+	<MechControlBeacon.label>메카노이드 제어 비콘</MechControlBeacon.label>
+	<MechControlBeacon.description>연결된 메카니터의 메크링크 신호 중 더 짧은 파장을 재현할 수 있는 소형 무선 비콘입니다.\n\n이 비콘은 최대 3기의 메카노이드와 연결할 수 있습니다.\n\n크기가 작고 구조가 단순하여 전파가 좁은 범위로 제한됩니다.</MechControlBeacon.description>
+
+	<MechControlTower.label>메카노이드 제어 타워</MechControlTower.label>
+	<MechControlTower.description>연결된 메카니터의 메크링크 신호처럼 더 다양한 파장을 다룰 수 있는 무선 타워입니다.\n\n이 타워는 최대 7기의 메카노이드에게 명령을 보낼 수 있으며, 전파는 메카노이드 제어 비콘보다 약 50% 더 멀리 도달합니다.</MechControlTower.description>
+
+	<BandwidthControlTower.label>대역폭 제어 타워</BandwidthControlTower.label>
+	<BandwidthControlTower.description>이 제어 타워는 제한 없는 수의 메카노이드에게 명령 신호를 보낼 수 있습니다.\n또한 대역폭 확장기가 내장되어 있어 연결된 메카니터에게 대역폭 5를 줍니다.\n메카노이드 신호의 부하 때문에 많은 전력을 소모합니다.</BandwidthControlTower.description>
+
+	<MechOverdriveBeacon.label>메카노이드 오버드라이브 비콘</MechOverdriveBeacon.label>
+	<MechOverdriveBeacon.description>이 소형 신호 비콘은 메카노이드의 처리 장치를 오버클럭하는 신호를 보내 이동과 조작에 직접적인 보너스를 줍니다.\n대신 비콘의 파장 다양성이 매우 제한적입니다. 한 번에 최대 2기의 메카노이드만 제어할 수 있으며, 전파도 아주 짧은 거리까지만 닿습니다.</MechOverdriveBeacon.description>
+</LanguageData>

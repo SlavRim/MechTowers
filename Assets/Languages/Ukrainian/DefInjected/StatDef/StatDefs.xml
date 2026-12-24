@@ -1,0 +1,11 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+	<MechBuilding_Radius.label>радіус сигналу</MechBuilding_Radius.label>
+	<MechBuilding_Radius.description>Максимальна відстань, на яку цей пристрій може передавати накази механоїдам.</MechBuilding_Radius.description>
+
+	<MechBuilding_MaxLinks.label>максимум пов'язаних механоїдів</MechBuilding_MaxLinks.label>
+	<MechBuilding_MaxLinks.description>Ліміт механоїдів, які можуть отримувати накази від цього пристрою.</MechBuilding_MaxLinks.description>
+
+	<MechBuilding_Bandwidth.label>приріст пропускної здатності</MechBuilding_Bandwidth.label>
+	<MechBuilding_Bandwidth.description>Кількість пропускної здатності, яку цей пристрій надає пов'язаному механітору.</MechBuilding_Bandwidth.description>
+</LanguageData>

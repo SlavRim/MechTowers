@@ -1,0 +1,5 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+	<UnableOrderTo>Impossible de donner des ordres aux mécanoïdes !</UnableOrderTo>
+	<MayExceedLimit>La limite de mécanoïdes risque d'être dépassée.</MayExceedLimit>
+</LanguageData>

@@ -1,0 +1,11 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+	<MechBuilding_Radius.label>promień sygnału</MechBuilding_Radius.label>
+	<MechBuilding_Radius.description>Maksymalna odległość, na jaką to urządzenie może przesyłać rozkazy mechanoidom.</MechBuilding_Radius.description>
+
+	<MechBuilding_MaxLinks.label>maks. podłączonych mechanoidów</MechBuilding_MaxLinks.label>
+	<MechBuilding_MaxLinks.description>Maksymalna liczba mechanoidów, które mogą otrzymywać rozkazy z tego urządzenia.</MechBuilding_MaxLinks.description>
+
+	<MechBuilding_Bandwidth.label>przyrost przepustowości</MechBuilding_Bandwidth.label>
+	<MechBuilding_Bandwidth.description>Ilość przepustowości, jaką to urządzenie daje powiązanemu mechanitorowi.</MechBuilding_Bandwidth.description>
+</LanguageData>

@@ -1,0 +1,11 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+	<MechBuilding_Radius.label>Signalradius</MechBuilding_Radius.label>
+	<MechBuilding_Radius.description>Die maximale Entfernung, über die dieses Gerät Befehle an Mechanoiden senden kann.</MechBuilding_Radius.description>
+
+	<MechBuilding_MaxLinks.label>max. verbundene Mechs</MechBuilding_MaxLinks.label>
+	<MechBuilding_MaxLinks.description>Die Höchstzahl an Mechanoiden, die von diesem Gerät Befehle empfangen können.</MechBuilding_MaxLinks.description>
+
+	<MechBuilding_Bandwidth.label>Bandbreitengewinn</MechBuilding_Bandwidth.label>
+	<MechBuilding_Bandwidth.description>Die Bandbreite, die dieses Gerät dem gebundenen Mechanitor gibt.</MechBuilding_Bandwidth.description>
+</LanguageData>

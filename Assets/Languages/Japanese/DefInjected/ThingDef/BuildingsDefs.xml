@@ -1,0 +1,14 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+	<MechControlBeacon.label>メカノイド制御ビーコン</MechControlBeacon.label>
+	<MechControlBeacon.description>紐づけられたメカニターのメックリンク信号のより短い波長を再現できる小型の無線ビーコン。\n\nこのビーコンは最大3体のメカノイドと接続できます。\n\n小型で構造が単純なため、電波は狭い範囲に限られます。</MechControlBeacon.description>
+
+	<MechControlTower.label>メカノイド制御タワー</MechControlTower.label>
+	<MechControlTower.description>紐づけられたメカニターのメックリンク信号のように、より多様な波長に対応できる無線塔。\n\nこのタワーは最大7体のメカノイドに命令を送ることができ、電波はメカノイド制御ビーコンよりも約50%遠くまで届きます。</MechControlTower.description>
+
+	<BandwidthControlTower.label>帯域幅制御タワー</BandwidthControlTower.label>
+	<BandwidthControlTower.description>この制御タワーは、無制限の数のメカノイドに命令信号を送ることができます。\nまた帯域幅拡張器を内蔵しており、紐づけられたメカニターに帯域幅を5与えます。\nメカノイドの信号による負荷のため、大量の電力を消費します。</BandwidthControlTower.description>
+
+	<MechOverdriveBeacon.label>メカノイド・オーバードライブビーコン</MechOverdriveBeacon.label>
+	<MechOverdriveBeacon.description>この小型の信号ビーコンは、メカノイドの処理ユニットをオーバークロックする信号を送り、移動と操作に直接ボーナスを与えます。\n代償として、波長の種類が非常に限られています。同時に命令できるのは最大2体までで、電波も非常に短い範囲にしか届きません。</MechOverdriveBeacon.description>
+</LanguageData>

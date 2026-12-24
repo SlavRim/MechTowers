@@ -1,0 +1,14 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+	<MechControlBeacon.label>Latarnia kontroli mechanoidów</MechControlBeacon.label>
+	<MechControlBeacon.description>Mała latarnia radiowa zdolna odtwarzać krótszą długość fali sygnału mechlinku powiązanego mechanitora.\n\nTa latarnia może połączyć się z maksymalnie 3 mechanoidami.\n\nZ powodu niewielkich rozmiarów i prostoty jej fale radiowe obejmują tylko niewielki obszar.</MechControlBeacon.description>
+
+	<MechControlTower.label>Wieża kontroli mechanoidów</MechControlTower.label>
+	<MechControlTower.description>Wieża radiowa zdolna do większej różnorodności długości fal, podobnie jak sygnał mechlinku powiązanego mechanitora.\n\nTa wieża może wysyłać rozkazy maksymalnie 7 mechanoidom, a jej fale radiowe sięgają prawie o 50% dalej niż fale Latarni kontroli mechanoidów.</MechControlTower.description>
+
+	<BandwidthControlTower.label>Wieża kontroli przepustowości</BandwidthControlTower.label>
+	<BandwidthControlTower.description>Ta wieża kontrolna może kierować sygnały rozkazów do nieograniczonej liczby mechanoidów.\nZawiera też rozszerzacz przepustowości, który daje powiązanemu mechanitorowi 5 przepustowości.\nZ powodu obciążenia sygnałami mechanoidów pobiera duże ilości energii.</BandwidthControlTower.description>
+
+	<MechOverdriveBeacon.label>Latarnia przetaktowania mechanoidów</MechOverdriveBeacon.label>
+	<MechOverdriveBeacon.description>Ta mała latarnia sygnałowa może kierować sygnały zdolne przetaktować jednostki przetwarzające mechanoidów, dając bezpośrednią premię do ruchu i manipulacji.\nWadą jest to, że latarnia ma bardzo ograniczoną różnorodność długości fal: może kierować jednocześnie maksymalnie 2 mechanoidy, a jej fale radiowe sięgają tylko bardzo krótkiego zasięgu.</MechOverdriveBeacon.description>
+</LanguageData>

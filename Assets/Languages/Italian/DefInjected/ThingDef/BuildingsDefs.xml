@@ -1,0 +1,14 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+	<MechControlBeacon.label>Faro di controllo meccanoide</MechControlBeacon.label>
+	<MechControlBeacon.description>Un piccolo faro radio in grado di replicare una lunghezza d'onda più corta del segnale del mechlink del meccanitore collegato.\n\nQuesto faro può collegarsi fino a 3 meccanoidi.\n\nA causa delle sue dimensioni ridotte e della sua semplicità, le sue onde radio sono limitate a un'area ristretta.</MechControlBeacon.description>
+
+	<MechControlTower.label>Torre di controllo meccanoide</MechControlTower.label>
+	<MechControlTower.description>Una torre radio capace di una maggiore varietà di lunghezze d'onda, simile al segnale del mechlink del meccanitore collegato.\n\nQuesta torre può inviare ordini fino a 7 meccanoidi, e le sue onde radio arrivano quasi il 50% più lontano di quelle del faro di controllo meccanoide.</MechControlTower.description>
+
+	<BandwidthControlTower.label>Torre di controllo della banda</BandwidthControlTower.label>
+	<BandwidthControlTower.description>Questa torre di controllo può dirigere i segnali di ordine a un numero illimitato di meccanoidi.\nContiene anche un estensore di banda, che fornisce 5 di banda al meccanitore collegato.\nA causa del carico dei segnali dei meccanoidi, assorbe una grande quantità di energia.</BandwidthControlTower.description>
+
+	<MechOverdriveBeacon.label>Faro overdrive meccanoide</MechOverdriveBeacon.label>
+	<MechOverdriveBeacon.description>Questo piccolo faro di segnale può dirigere segnali in grado di overcloccare le unità di elaborazione dei meccanoidi, concedendo un bonus diretto a movimento e manipolazione.\nIl compromesso è che il faro è molto limitato nella varietà di lunghezze d'onda: può dirigere al massimo 2 meccanoidi alla volta e le sue onde radio hanno una portata molto breve.</MechOverdriveBeacon.description>
+</LanguageData>

@@ -1,0 +1,14 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+	<MechControlBeacon.label>Balise de contrôle de mécanoïdes</MechControlBeacon.label>
+	<MechControlBeacon.description>Une petite balise radio capable de reproduire une longueur d'onde plus courte du signal de mécalien du mécanitor lié.\n\nCette balise peut se lier à 3 mécanoïdes au maximum.\n\nÀ cause de sa petite taille et de sa simplicité, ses ondes radio sont limitées à une zone réduite.</MechControlBeacon.description>
+
+	<MechControlTower.label>Tour de contrôle de mécanoïdes</MechControlTower.label>
+	<MechControlTower.description>Une tour radio capable d'une plus grande variété de longueurs d'onde, à l'image du signal de mécalien du mécanitor lié.\n\nCette tour peut envoyer des ordres à 7 mécanoïdes au maximum, et ses ondes radio portent près de 50 % plus loin que celles de la balise de contrôle de mécanoïdes.</MechControlTower.description>
+
+	<BandwidthControlTower.label>Tour de contrôle de bande passante</BandwidthControlTower.label>
+	<BandwidthControlTower.description>Cette tour de contrôle peut diriger des signaux d'ordre vers un nombre illimité de mécanoïdes.\nElle contient aussi un extenseur de bande passante, qui donne 5 de bande passante au mécanitor lié.\nÀ cause de la charge des signaux de mécanoïdes, elle consomme une grande quantité d'énergie.</BandwidthControlTower.description>
+
+	<MechOverdriveBeacon.label>Balise de surcadençage de mécanoïdes</MechOverdriveBeacon.label>
+	<MechOverdriveBeacon.description>Cette petite balise peut diriger des signaux capables de surcadencer les unités de traitement des mécanoïdes, offrant un bonus direct au déplacement et à la manipulation.\nEn contrepartie, la balise est très limitée en variété de longueurs d'onde : elle ne peut diriger que 2 mécanoïdes à la fois, et ses ondes radio n'ont qu'une très courte portée.</MechOverdriveBeacon.description>
+</LanguageData>

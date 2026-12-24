@@ -1,0 +1,14 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+	<MechControlBeacon.label>Mech-Kontrollbake</MechControlBeacon.label>
+	<MechControlBeacon.description>Eine kleine Funkbake, die eine kürzere Wellenlänge des Mechlink-Signals des verbundenen Mechanitors nachbilden kann.\n\nDiese Bake kann sich mit bis zu 3 Mechanoiden verbinden.\n\nWegen ihrer geringen Größe und einfachen Bauweise ist die Reichweite ihrer Funkwellen auf ein kleines Gebiet begrenzt.</MechControlBeacon.description>
+
+	<MechControlTower.label>Mech-Kontrollturm</MechControlTower.label>
+	<MechControlTower.description>Ein Funkturm mit größerer Wellenlängenvielfalt, ähnlich dem Mechlink-Signal des verbundenen Mechanitors.\n\nDieser Turm kann Befehle an bis zu 7 Mechanoide senden, und seine Funkwellen reichen fast 50 % weiter als die der Mech-Kontrollbake.</MechControlTower.description>
+
+	<BandwidthControlTower.label>Bandbreiten-Kontrollturm</BandwidthControlTower.label>
+	<BandwidthControlTower.description>Dieser Kontrollturm kann Befehlssignale an beliebig viele Mechanoide leiten.\nEr enthält außerdem einen Bandbreitenerweiterer, der dem verbundenen Mechanitor 5 Bandbreite gibt.\nDurch die Belastung der Mechanoiden-Signale verbraucht er sehr viel Strom.</BandwidthControlTower.description>
+
+	<MechOverdriveBeacon.label>Mech-Overdrive-Bake</MechOverdriveBeacon.label>
+	<MechOverdriveBeacon.description>Diese kleine Signalbake kann Signale aussenden, die die Prozessoren von Mechanoiden übertakten und Bewegung und Manipulation direkt verbessern.\nDer Nachteil: Die Bake ist in ihrer Wellenlängenvielfalt stark eingeschränkt. Sie kann höchstens 2 Mechanoide gleichzeitig steuern, und ihre Funkwellen haben nur eine sehr geringe Reichweite.</MechOverdriveBeacon.description>
+</LanguageData>

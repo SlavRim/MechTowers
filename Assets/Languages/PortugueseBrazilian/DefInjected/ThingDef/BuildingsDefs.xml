@@ -1,0 +1,14 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+	<MechControlBeacon.label>Farol de controle mecanoide</MechControlBeacon.label>
+	<MechControlBeacon.description>Um pequeno farol de rádio capaz de replicar um comprimento de onda menor do sinal do mechlink do mecanitor vinculado.\n\nEste farol pode se vincular a até 3 mecanoides.\n\nPor ser pequeno e simples, suas ondas de rádio ficam restritas a uma área reduzida.</MechControlBeacon.description>
+
+	<MechControlTower.label>Torre de controle mecanoide</MechControlTower.label>
+	<MechControlTower.description>Uma torre de rádio capaz de maior variedade de comprimentos de onda, semelhante ao sinal do mechlink do mecanitor vinculado.\n\nEsta torre pode enviar ordens a até 7 mecanoides, e suas ondas de rádio alcançam quase 50% mais longe que as do Farol de controle mecanoide.</MechControlTower.description>
+
+	<BandwidthControlTower.label>Torre de controle de largura de banda</BandwidthControlTower.label>
+	<BandwidthControlTower.description>Esta torre de controle é capaz de direcionar sinais de ordem a uma quantidade ilimitada de mecanoides.\nEla também contém um extensor de largura de banda, que concede 5 de largura de banda ao mecanitor vinculado.\nDevido à carga dos sinais dos mecanoides, ela consome uma grande quantidade de energia.</BandwidthControlTower.description>
+
+	<MechOverdriveBeacon.label>Farol de overdrive mecanoide</MechOverdriveBeacon.label>
+	<MechOverdriveBeacon.description>Este pequeno farol de sinal pode direcionar sinais capazes de fazer overclock nas unidades de processamento dos mecanoides, concedendo um bônus direto de movimento e manipulação.\nA desvantagem é que o farol é muito limitado em variedade de comprimentos de onda: só pode direcionar no máximo 2 mecanoides ao mesmo tempo, e suas ondas de rádio alcançam apenas uma distância muito curta.</MechOverdriveBeacon.description>
+</LanguageData>

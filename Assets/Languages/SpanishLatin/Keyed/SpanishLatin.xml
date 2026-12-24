@@ -1,0 +1,5 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+	<UnableOrderTo>¡No se les pueden dar órdenes a los mecanoides!</UnableOrderTo>
+	<MayExceedLimit>Es posible que se exceda el límite de mecanoides.</MayExceedLimit>
+</LanguageData>

@@ -1,0 +1,11 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+	<MechBuilding_Radius.label>信号半径</MechBuilding_Radius.label>
+	<MechBuilding_Radius.description>この装置がメカノイドに命令を送信できる最大距離。</MechBuilding_Radius.description>
+
+	<MechBuilding_MaxLinks.label>最大接続メカノイド数</MechBuilding_MaxLinks.label>
+	<MechBuilding_MaxLinks.description>この装置から命令を受け取れるメカノイドの上限数。</MechBuilding_MaxLinks.description>
+
+	<MechBuilding_Bandwidth.label>帯域幅の増加</MechBuilding_Bandwidth.label>
+	<MechBuilding_Bandwidth.description>この装置が紐づけられたメカニターに与える帯域幅。</MechBuilding_Bandwidth.description>
+</LanguageData>
