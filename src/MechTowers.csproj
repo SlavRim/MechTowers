@@ -3,15 +3,13 @@
     <PropertyGroup>
         <ModName>MechTowers</ModName>
         <RootNamespace>MechTowers</RootNamespace>
+        <Harmony>true</Harmony>
     </PropertyGroup>
 
     <ItemGroup>
 	  <Publicize Include="mscorlib" />
 	</ItemGroup>
 
-    <ItemGroup>
-        <PackageReference Include="Lib.Harmony" Version="2.2.0" ExcludeAssets="runtime" />
-    </ItemGroup>
 
     <ItemGroup>
         <Using Include="RimTerritory" />

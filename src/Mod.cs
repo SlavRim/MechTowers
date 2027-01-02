@@ -25,14 +25,14 @@ public sealed class Mod : Verse.Mod
 
             DebugMessage("Patching.");
 
-            Harmony.PatchAll();
+            HarmonyPatcher.Apply();
 
             DebugMessage("Loaded successfully.");
         }
         catch (Exception ex)
         {
             DebugMessage("Failed to load.", Log.Error);
-            Harmony.UnpatchAll(Harmony.Id);
+            HarmonyPatcher.Harmony.UnpatchAll(HarmonyPatcher.Harmony.Id);
             DebugMessage(ex, Log.Error);
         }
     }
